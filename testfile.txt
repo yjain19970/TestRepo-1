@@ -1,1 +1,9 @@
 hello everyone!!!!
+
+
+
+1. git init -> initialise git in the repo for tracking.
+2. git status -> tells e the status of my folder. 
+3. git add file_name -> adding a file to git tracking. 
+4. git commit -m "commit message here" -> This will basically tel git that you watn to save the changes till here.
+
